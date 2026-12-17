@@ -3,11 +3,11 @@
 **Audit Date:** 2026-12-17  
 **Environment Software Versions:** Python `3.11.2` | Node.js `v18.20.4` | QGIS / PyQGIS / GDAL (`osgeo`): Not available in current environment | Google Earth Engine Code Editor: Not available in current environment
 
-This file transparently records the actual verification status of every script in `geospatial-code/`. Syntax validation does **not** prove runtime execution in QGIS or Google Earth Engine.
+This file transparently records the actual verification status of every script in `this repository`. Syntax validation does **not** prove runtime execution in QGIS or Google Earth Engine.
 
 ## Individual Script Verification Matrix (24 Scripts)
 
-### PyQGIS Scripts (`pyqgis/scripts/` - 20 scripts; workflow `17` intentionally omitted)
+### PyQGIS Scripts (`pyqgis/` - 20 scripts; workflow `17` intentionally omitted)
 
 | # | Script | Static Inspection | Syntax Validation | Dependency Availability | Runtime Execution | Output Verification |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -43,4 +43,4 @@ This file transparently records the actual verification status of every script i
 
 ## GDAL / OGR Resources
 
-`gdal-ogr/README.md` contains reference CLI command equivalents (`ogr2ogr`, `gdalwarp`, `gdaldem`) rather than standalone scripts. Live GDAL CLI execution was not performed in this environment.
+`gdal-ogr/GDAL_OGR_WORKFLOWS.md` contains reference CLI command equivalents (`ogr2ogr`, `gdalwarp`, `gdaldem`) rather than standalone scripts. Live GDAL CLI execution was not performed in this environment.

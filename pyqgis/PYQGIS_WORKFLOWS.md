@@ -2,7 +2,7 @@
 
 ## Provenance Statement
 
-All scripts under `pyqgis/scripts/` are **Reconstructed Reference Implementations** written from documented LAPSSET GIS and Remote Sensing workflows, known datasets, CRS standards, and processing parameters. They are **not** recovered original production scripts and are **not** claimed to reproduce original report tables verbatim.
+All scripts under `pyqgis/` are **Reconstructed Reference Implementations** written from documented LAPSSET GIS and Remote Sensing workflows, known datasets, CRS standards, and processing parameters. They are **not** recovered original production scripts and are **not** claimed to reproduce original report tables verbatim.
 
 Workflow number `17` is intentionally omitted because no documented workflow carries that number.
 

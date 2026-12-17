@@ -1,6 +1,6 @@
 # Workflow and Execution Guide
 
-This guide covers software requirements, coordinate reference system (CRS) conventions, and execution instructions for the **Reconstructed Reference Implementations** in `geospatial-code/`.
+This guide covers software requirements, coordinate reference system (CRS) conventions, and execution instructions for the **Reconstructed Reference Implementations** in `this repository`.
 
 ## Software Requirements
 
@@ -24,7 +24,7 @@ Use the CRS appropriate to each spatial operation rather than applying one proje
 ### Option A: QGIS Python Console (Recommended for Layout Scripts)
 1. Open QGIS 3.34 LTR or newer.
 2. Go to **Plugins > Python Console** and click the **Show Editor** icon.
-3. Open the target `.py` file from `pyqgis/scripts/`.
+3. Open the target `.py` file from `pyqgis/`.
 4. Edit the `CONFIG` block at the top of the script to point to your local input and output directories. No machine-specific paths are hardcoded.
 5. Click **Run Script** and review console logs and validation summaries.
 

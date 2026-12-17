@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This document records the methodology, known project parameters, and open verification items governing the **Reconstructed Reference Implementations** in `geospatial-code/`.
+This document records the methodology, known project parameters, and open verification items governing the **Reconstructed Reference Implementations** in `this repository`.
 
 ## Project Context
 
